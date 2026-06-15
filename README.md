@@ -1,7 +1,7 @@
 ## Hey, I'm Fetch 👋
 
 I like building things.  
-I mostly work with JavaScript and web technologies, but I'm currently diving into Java and Minecraft modding.
+I mostly work with JavaScript and web technologies, I'm currently diving into PHP and its frameworks.
 
 ## My Stack
 <p align="center">
